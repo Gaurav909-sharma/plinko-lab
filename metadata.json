@@ -1,0 +1,8 @@
+{
+  "name": "Plinko Lab",
+  "description": "A provably-fair cryptographic Plinko game built on HTML5 Canvas, SHA-256 seed committing, and a custom xorshift32 PRNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

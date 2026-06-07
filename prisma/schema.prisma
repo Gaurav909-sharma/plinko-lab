@@ -1,0 +1,27 @@
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Round {
+  id               String    @id @default(cuid())
+  createdAt        DateTime  @default(now())
+  status           String
+  nonce            String
+  commitHex        String
+  serverSeed       String?
+  clientSeed       String    @default("")
+  combinedSeed     String    @default("")
+  pegMapHash       String    @default("")
+  rows             Int       @default(12)
+  dropColumn       Int       @default(6)
+  binIndex         Int       @default(0)
+  payoutMultiplier Float     @default(1.0)
+  betCents         Int       @default(100)
+  pathJson         String    @default("[]") // For SQLite, Json fields are mapped as String or we can use String and parse it
+  revealedAt       DateTime?
+}
