@@ -270,8 +270,8 @@ async function startServer() {
     });
   }
 
-  app.listen(PORT, "localhost", () => {
-    console.log(`[Plinko Lab] Server running on http://localhost:${PORT}`);
+  app.listen(PORT, "0.0.0.0", () => {
+    console.log(`[Plinko Lab] Server running on ${PORT}`);
   });
 }
 
